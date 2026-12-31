@@ -68,7 +68,7 @@ o+='<rect x="'+x+'" y="'+y+'" width="'+bwi+'" height="'+bh+'" rx="4" class="'+(s
 if(se.ref&&se.ref[i]!=null){var ry=T+h-h*se.ref[i]/10;o+='<line x1="'+(x-4)+'" x2="'+(x+bwi+4)+'" y1="'+ry+'" y2="'+ry+'" class="rf"/>'}});
 o+='<text x="'+cx+'" y="'+(H-16)+'" class="ax" text-anchor="middle">'+esc(c.length>12?c.slice(0,11)+'…':c)+'</text>'});
 return o+'</svg>'}
-var EXEC_URL='DÁN-ĐƯỜNG-DẪN-/exec-CỦA-BẠN-VÀO-ĐÂY';
+var EXEC_URL='https://script.google.com/macros/s/AKfycbyealyo8yx4PeJoFojAAsrXEefz6noLfC46ZV4bnaIiOMyACfs571mRC-j0W7-x7FC5iw/exec';
 function fetchData(m,ok,fail){
 if(typeof google!=='undefined'&&google.script&&google.script.run){google.script.run.withSuccessHandler(ok).withFailureHandler(fail).layDuLieuPhuHuynh(m);return}
 if(!/^https:\/\/script\.google\.com\//.test(EXEC_URL)){$('er').textContent='Trang chưa được cấu hình. Giáo viên cần dán đường dẫn Apps Script (kết thúc bằng /exec) vào biến EXEC_URL trong tệp.';$('go').disabled=false;return}
